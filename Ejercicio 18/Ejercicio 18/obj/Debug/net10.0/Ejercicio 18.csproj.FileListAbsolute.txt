@@ -1,0 +1,14 @@
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\bin\Debug\net10.0\Ejercicio 18.exe
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\bin\Debug\net10.0\Ejercicio 18.deps.json
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\bin\Debug\net10.0\Ejercicio 18.runtimeconfig.json
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\bin\Debug\net10.0\Ejercicio 18.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\bin\Debug\net10.0\Ejercicio 18.pdb
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.AssemblyInfoInputs.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.AssemblyInfo.cs
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.csproj.CoreCompileInputs.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\refint\Ejercicio 18.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.pdb
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\Ejercicio 18.genruntimeconfig.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 18\Ejercicio 18\obj\Debug\net10.0\ref\Ejercicio 18.dll

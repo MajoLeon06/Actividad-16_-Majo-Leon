@@ -1,0 +1,14 @@
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\bin\Debug\net10.0\Ejercicio 13.exe
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\bin\Debug\net10.0\Ejercicio 13.deps.json
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\bin\Debug\net10.0\Ejercicio 13.runtimeconfig.json
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\bin\Debug\net10.0\Ejercicio 13.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\bin\Debug\net10.0\Ejercicio 13.pdb
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.AssemblyInfoInputs.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.AssemblyInfo.cs
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.csproj.CoreCompileInputs.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\refint\Ejercicio 13.dll
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.pdb
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\Ejercicio 13.genruntimeconfig.cache
+C:\Users\MARIA JOSE\OneDrive\Escritorio\Universidad\Primer Semestre\Pensamiento computacional\Actividad 16\Ejercicio 13\Ejercicio 13\obj\Debug\net10.0\ref\Ejercicio 13.dll
